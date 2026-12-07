@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Template and placeholder specifications for file export &#8212; novelibre</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../_static/documentation_options.js?v=485cccf8"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'specs/specifications_for_file_export';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="icon" href="../_static/nLogo32.ico"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="prev" title="Components" href="components.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="5.69+" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search text ..."
+         aria-label="Search text ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class=" navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/novelibre.png" class="logo__image only-light" alt="novelibre - Home"/>
+    <img src="../_static/novelibre.png" class="logo__image only-dark pst-js-only" alt="novelibre - Home"/>
+  
+  
+</a></div>
+    
+  </div>
+  
+  <div class=" navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../screenshots.html">
+    Screenshots
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../features.html">
+    Features
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../addons.html">
+    Add-ons
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="../documentation.html">
+    Documentation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://peter88213.github.io/novelibre">
+    Download
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://github.com/peter88213/novelibre/discussions">
+    Discussions
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://github.com/peter88213/novelibre/issues">
+    Issues
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+        </div>
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div>
+        </div>
+      
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/peter88213/novelibre" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://peter88213.github.io/novelibre-de" title="Deutsch" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/germany.png" class="icon-link-image" alt="Deutsch"/></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+    </div>
+  
+    <div class="navbar-persistent--mobile">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../screenshots.html">
+    Screenshots
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../features.html">
+    Features
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../addons.html">
+    Add-ons
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="../documentation.html">
+    Documentation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://peter88213.github.io/novelibre">
+    Download
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://github.com/peter88213/novelibre/discussions">
+    Discussions
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://github.com/peter88213/novelibre/issues">
+    Issues
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/peter88213/novelibre" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://peter88213.github.io/novelibre-de" title="Deutsch" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><img src="../_static/germany.png" class="icon-link-image" alt="Deutsch"/></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../documentation.html" class="nav-link">Documentation</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="index.html" class="nav-link">Software specifications</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Template and placeholder specifications for file export</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="template-and-placeholder-specifications-for-file-export">
+<h1>Template and placeholder specifications for file export<a class="headerlink" href="#template-and-placeholder-specifications-for-file-export" title="Link to this heading">#</a></h1>
+<p>Template-based file export: The application script iterates over
+chapters, sections, characters, locations, and items, selecting a
+template for each and replacing the placeholders with project data.</p>
+<section id="list-of-templates">
+<h2>List of templates<a class="headerlink" href="#list-of-templates" title="Link to this heading">#</a></h2>
+<section id="project-level-templates">
+<h3>Project level templates<a class="headerlink" href="#project-level-templates" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">fileHeader</span></code> (Text at the beginning of the exported file)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">fileFooter</span></code> (Text at the end of the exported file)</p></li>
+</ul>
+</section>
+<section id="chapter-level-templates">
+<h3>Chapter level templates<a class="headerlink" href="#chapter-level-templates" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">partTemplate</span></code> (chapter header; applied to chapters marked “section
+beginning”)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">chapterTemplate</span></code> (chapter header; applied to all “used” and
+“normal” chapters unless a “part template” exists)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">unusedChapterTemplate</span></code> (chapter header; applied to chapters marked
+“unused”)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">chapterEndTemplate</span></code> (chapter footer; applied to all “used” and
+“normal” chapters unless a “part template” exists)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">unusedChapterEndTemplate</span></code> (chapter footer; applied to chapters
+marked “unused”)</p></li>
+</ul>
+</section>
+<section id="section-level-templates">
+<h3>Section level templates<a class="headerlink" href="#section-level-templates" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">sectionTemplate</span></code> (applied to “used” sections within “normal”
+chapters)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">firstSectionTemplate</span></code> (applied to sections at the beginning of the
+chapter)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">appendedSectionTemplate</span></code> (applied to sections marked “append to
+previous”)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">unusedSectionTemplate</span></code> (applied to “unused” sections)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">epigraphTemplate</span></code> (applied to epigraphs)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">sectionDivider</span></code> (lead sections, beginning from the second in
+chapter)</p></li>
+</ul>
+</section>
+<section id="world-building-templates">
+<h3>World building templates<a class="headerlink" href="#world-building-templates" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">characterSectionHeading</span></code> (precedes the characters)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">characterTemplate</span></code> (applied to each character)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">locationSectionHeading</span></code> (precedes the locations)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">locationTemplate</span></code> (applied to each location)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">itemSectionHeading</span></code> (precedes the items)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">itemTemplate</span></code> (applied to each item)</p></li>
+</ul>
+</section>
+</section>
+<section id="placeholders">
+<h2>Placeholders<a class="headerlink" href="#placeholders" title="Link to this heading">#</a></h2>
+<section id="syntax">
+<h3>Syntax<a class="headerlink" href="#syntax" title="Link to this heading">#</a></h3>
+<p>There are two options:</p>
+<ol class="arabic simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$Placeholder</span></code> – If the placeholder is followed by a character that
+is clearly recognizable as a separator, e.g. a blank.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">${Placeholder}</span></code> – If the placeholder is followed by a character
+that is not recognizable as a separator.</p></li>
+</ol>
+</section>
+<section id="project-template-placeholders">
+<h3>“Project template” placeholders<a class="headerlink" href="#project-template-placeholders" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$Title</span></code> - Project title</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Desc</span></code> - Project description</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$AuthorName</span></code> - Author’s name</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Language</span></code> - Language code acc. to ISO 639-1</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Country</span></code> - Country code acc. to ISO 3166-2</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$NotASceneField1</span></code> - Field 1 name for sections that aren’t scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$NotASceneField2</span></code> - Field 2 name for sections that aren’t scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$NotASceneField3</span></code> - Field 3 name for sections that aren’t scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$OtherSceneField1</span></code> - Field 1 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$OtherSceneField2</span></code> - Field 2 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$OtherSceneField3</span></code> - Field 3 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CharacterField1</span></code> - Field 1 name for character data</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CharacterField2</span></code> - Field 2 name for character data</p></li>
+</ul>
+<p><strong>Deprecated:</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomPlotProgress</span></code> - Field 1 name for sections that aren’t
+scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomCharacterization</span></code> - Field 2 name for sections that aren’t
+scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomWorldBuilding</span></code> - Field 3 name for sections that aren’t
+scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomGoal</span></code> - Field 1 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomConflict</span></code> - Field 2 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomOutcome</span></code> - Field 3 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomChrBio</span></code> - Field 1 name for character data</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomChrGoals</span></code> - Field 2 name for character data</p></li>
+</ul>
+</section>
+<section id="chapter-template-placeholders">
+<h3>“Chapter template” placeholders<a class="headerlink" href="#chapter-template-placeholders" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$ID</span></code> - Chapter ID,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ChapterNumber</span></code> - Chapter number (in sort order),</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Title</span></code> - Chapter title</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Desc</span></code> - Chapter description</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Notes</span></code> - Chapter notes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectName</span></code> - URL-coded file name without suffix and extension</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectPath</span></code> - URL-coded fpath to the project directory</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Language</span></code> - Language code acc. to ISO 639-1</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Country</span></code> - Country code acc. to ISO 3166-2</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ManuscriptSuffix</span></code> - File name suffix of the manuscript</p></li>
+</ul>
+</section>
+<section id="section-template-placeholders">
+<h3>“Section template” placeholders<a class="headerlink" href="#section-template-placeholders" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$ID</span></code> - Section ID,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$SectionNumber</span></code> - Section number (in sort order),</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Title</span></code> - Section title</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Desc</span></code> - Section description</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$WordCount</span></code> - Section word count</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$WordsTotal</span></code> - Accumulated word count including the current
+section</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Status</span></code> - Section status (Outline, Draft etc.)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$SectionContent</span></code> - Section content</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Date</span></code> - Specific section date (yyyy-mm-dd)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Time</span></code> - Time section begins: (hh:mm)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$OdsTime</span></code> - Time section begins: (PThhHmmMssS)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Day</span></code> - Day section begins</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ScDate</span></code> - Date or day (localized)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$DateYear</span></code> - Year</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$DateMonth</span></code> - Month (number)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$DateDay</span></code> - Day (number)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$DateWeekday</span></code> - Day of the week (name)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$MonthName</span></code> - Month (name)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$LastsDays</span></code> - Amount of time section lasts: days</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$LastsHours</span></code> - Amount of time section lasts: hours</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$LastsMinutes</span></code> - Amount of time section lasts: minutes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Duration</span></code> - Combination of days and hours and minutes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Scene</span></code> - The sections’s kind of scene, if any</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Goal</span></code> - The section protagonist’s goal</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Conflict</span></code> - The section conflict</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Outcome</span></code> - The section outcome</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Tags</span></code> - Comma-separated list of section tags</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Characters</span></code> - Comma-separated list of characters assigned to the
+section</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Viewpoint</span></code> - Viewpoint character</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Locations</span></code> - Comma-separated list of locations assigned to the
+section</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Items</span></code> - Comma-separated list of items assigned to the section</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Notes</span></code> - Section notes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectName</span></code> - URL-coded file name without suffix and extension</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectPath</span></code> - URL-coded fpath to the project directory</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Language</span></code> - Language code acc. to ISO 639-1</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Country</span></code> - Country code acc. to ISO 3166-2</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ManuscriptSuffix</span></code> - File name suffix of the manuscript</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$SectionsSuffix</span></code> - File name suffix of the section descriptions</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$NotASceneField1</span></code> - Field 1 name for sections that aren’t scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$NotASceneField2</span></code> - Field 2 name for sections that aren’t scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$NotASceneField3</span></code> - Field 3 name for sections that aren’t scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$OtherSceneField1</span></code> - Field 1 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$OtherSceneField2</span></code> - Field 2 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$OtherSceneField3</span></code> - Field 3 name for other scenes</p></li>
+</ul>
+<p><strong>Deprecated:</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomPlotProgress</span></code> - Field 1 name for sections that aren’t
+scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomCharacterization</span></code> - Field 2 name for sections that aren’t
+scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomWorldBuilding</span></code> - Field 3 name for sections that aren’t
+scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomGoal</span></code> - Field 1 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomConflict</span></code> - Field 2 name for other scenes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomOutcome</span></code> - Field 3 name for other scenes</p></li>
+</ul>
+</section>
+<section id="character-template-placeholders">
+<h3>“Character template” placeholders<a class="headerlink" href="#character-template-placeholders" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$ID</span></code> - Character ID</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Title</span></code> - Character’s name</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Desc</span></code> - Character description</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Tags</span></code> - Character tags</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$AKA</span></code> - Alternative name</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Notes</span></code> - Character notes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Bio</span></code> - The character’s biography</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Goals</span></code> - The character’s goals in the story</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$FullName</span></code> - Character’s full name)</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Status</span></code> - Major/minor character</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectName</span></code> - URL-coded file name without suffix and extension</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectPath</span></code> - URL-coded fpath to the project directory</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CharactersSuffix</span></code> - File name suffix of the character
+descriptions</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$BirthDate</span></code> - Character’s birth date</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$DeathDate</span></code> - Character’s death date</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CharacterField1</span></code> - Field 1 name for character data</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CharacterField2</span></code> - Field 2 name for character data</p></li>
+</ul>
+<p><strong>Deprecated:</strong></p>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomChrBio</span></code> - Field 1 name for character data</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$CustomChrGoals</span></code> - Field 2 name for character data</p></li>
+</ul>
+</section>
+<section id="location-template-placeholders">
+<h3>“Location template” placeholders<a class="headerlink" href="#location-template-placeholders" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$ID</span></code> - Location ID</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Title</span></code> - Location’s name</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Desc</span></code> - Location description</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Notes</span></code> - location notes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Tags</span></code> - Location tags</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$AKA</span></code> - Alternative name</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectName</span></code> - URL-coded file name without suffix and extension</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectPath</span></code> - URL-coded fpath to the project directory</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$LocationsSuffix</span></code> - File name suffix of the character descriptions</p></li>
+</ul>
+</section>
+<section id="item-template-placeholders">
+<h3>“Item template” placeholders<a class="headerlink" href="#item-template-placeholders" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$ID</span></code> - Item ID</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Title</span></code> - Item’s name</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Desc</span></code> - Item description</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Notes</span></code> - Item notes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Tags</span></code> - Item tags</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$AKA</span></code> - Alternative name</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectName</span></code> - URL-coded file name without suffix and extension</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectPath</span></code> - URL-coded fpath to the project directory</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ItemsSuffix</span></code> - File name suffix of the character descriptions</p></li>
+</ul>
+</section>
+<section id="plot-line-placeholders">
+<h3>“Plot line” placeholders<a class="headerlink" href="#plot-line-placeholders" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$ID</span></code> - Plot line ID,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Title</span></code> - Plot line title</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Desc</span></code> - Plot line description</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Notes</span></code> - Plot line notes</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectName</span></code> - URL-coded file name without suffix and extension</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectPath</span></code> - URL-coded fpath to the project directory</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Language</span></code> - Language code acc. to ISO 639-1</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Country</span></code> - Country code acc. to ISO 3166-2</p></li>
+</ul>
+</section>
+<section id="project-notes-placeholders">
+<h3>“Project notes” placeholders<a class="headerlink" href="#project-notes-placeholders" title="Link to this heading">#</a></h3>
+<ul class="simple">
+<li><p><code class="docutils literal notranslate"><span class="pre">$ID</span></code> - Project notes ID,</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Title</span></code> - Project notes title</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$Desc</span></code> - Project notes content</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectName</span></code> - URL-coded file name without suffix and extension</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">$ProjectPath</span></code> - URL-coded fpath to the project directory</p></li>
+</ul>
+</section>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="components.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Components</p>
+      </div>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#list-of-templates">List of templates</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#project-level-templates">Project level templates</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#chapter-level-templates">Chapter level templates</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#section-level-templates">Section level templates</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#world-building-templates">World building templates</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#placeholders">Placeholders</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#syntax">Syntax</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#project-template-placeholders">“Project template” placeholders</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#chapter-template-placeholders">“Chapter template” placeholders</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#section-template-placeholders">“Section template” placeholders</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#character-template-placeholders">“Character template” placeholders</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#location-template-placeholders">“Location template” placeholders</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#item-template-placeholders">“Item template” placeholders</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-line-placeholders">“Plot line” placeholders</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#project-notes-placeholders">“Project notes” placeholders</a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026 by Peter Triesberger. All rights reserved.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.2.0.
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>
