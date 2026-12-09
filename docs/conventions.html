@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>novelibre Conventions &#8212; novelibre</title>
+    <title>Conventions &#8212; novelibre</title>
   
   
   
@@ -408,7 +408,7 @@
      aria-label="Section Navigation">
   <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
   <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
-<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">novelibre Conventions</a></li>
+<li class="toctree-l1 current active"><a aria-current="page" class="current reference internal" href="#">Conventions</a></li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="specs/index.html">Software specifications</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l2"><a class="reference internal" href="specs/requirements_overview.html">Requirements overview</a></li>
 <li class="toctree-l2"><a class="reference internal" href="specs/user_stories.html">User stories</a></li>
@@ -459,7 +459,7 @@
     
     <li class="breadcrumb-item"><a href="documentation.html" class="nav-link">Documentation</a></li>
     
-    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">novelibre Conventions</span></li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">Conventions</span></li>
   </ul>
 </nav>
 </div>
@@ -476,43 +476,80 @@
 <div id="searchbox"></div>
                 <article class="bd-article">
                   
-  <section id="novelibre-conventions">
-<h1>novelibre Conventions<a class="headerlink" href="#novelibre-conventions" title="Link to this heading">#</a></h1>
+  <section id="conventions">
+<h1>Conventions<a class="headerlink" href="#conventions" title="Link to this heading">#</a></h1>
 <section id="coding-conventions">
 <h2>Coding conventions<a class="headerlink" href="#coding-conventions" title="Link to this heading">#</a></h2>
+<section id="runtime-environment">
+<h3>Runtime environment<a class="headerlink" href="#runtime-environment" title="Link to this heading">#</a></h3>
 <ul class="simple">
 <li><p>The code must be compatible with Python version 3.7.</p></li>
+</ul>
+</section>
+<section id="formatting">
+<h3>Formatting<a class="headerlink" href="#formatting" title="Link to this heading">#</a></h3>
+<ul class="simple">
 <li><p>The Python source code formatting shall follow the <a class="reference external" href="https://peps.python.org/pep-0008/">PEP
 8</a> style guide, except some
 naming conventions (see below).</p></li>
+</ul>
+</section>
+<section id="comments">
+<h3>Comments<a class="headerlink" href="#comments" title="Link to this heading">#</a></h3>
+<ul class="simple">
 <li><p>The code commenting follows the <a class="reference external" href="https://peps.python.org/pep-0257">PEP
 257</a> convention.
 <a class="reference external" href="https://docs.python.org/3/library/pydoc.html">pydoc</a> can be used
 to display documentation for the <em>novelibre</em> modules and classes.</p></li>
 <li><p>Instead of inserting inline comments, append block comments.</p></li>
 <li><p>Type hints are not used.</p></li>
+</ul>
+</section>
+<section id="strings">
+<h3>Strings<a class="headerlink" href="#strings" title="Link to this heading">#</a></h3>
+<ul>
 <li><p>Strings are preferably enclosed in single quotes. Double quotes
 should only be used if nesting with single quotes is unavoidable.</p></li>
 <li><p>Strings should not be concatenated with the <code class="docutils literal notranslate"><span class="pre">+</span></code> operator, but with
 f-strings. See <a class="reference external" href="https://peps.python.org/pep-0498/">PEP 498</a>.</p></li>
 <li><p>All strings that appear on the user interface must be prepared for
-translation with GNU gettext, like: <code class="docutils literal notranslate"><span class="pre">_('See</span> <span class="pre">this</span> <span class="pre">message.')</span></code>.</p></li>
+translation with GNU gettext, like: <code class="code docutils literal notranslate"><span class="pre">_('See</span> <span class="pre">this</span> <span class="pre">message.')</span></code>.</p></li>
+<li><p>Docstrings must begin and end with three double quotes <code class="docutils literal notranslate"><span class="pre">&quot;&quot;&quot;</span></code>.</p></li>
+<li><p>For multiline strings, it is preferable to use adjacent strings within brackets, like so:</p>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="p">(</span>
+    <span class="s1">'this is my really, really, really, really, really, really, '</span>
+    <span class="s1">'really long string that I would like to shorten.'</span>
+<span class="p">)</span>
+</pre></div>
+</div>
+</li>
+</ul>
+</section>
+<section id="packages-and-modules">
+<h3>Packages and modules<a class="headerlink" href="#packages-and-modules" title="Link to this heading">#</a></h3>
+<ul class="simple">
 <li><p>A package’s <code class="docutils literal notranslate"><span class="pre">__init__.py</span></code> must not contain code.</p></li>
 <li><p>Each novelibre class is implemented in its own module.</p></li>
 <li><p>novelibre classes are imported with <code class="docutils literal notranslate"><span class="pre">from</span> <span class="pre">&lt;module&gt;</span> <span class="pre">import</span> <span class="pre">&lt;class&gt;</span></code>.</p></li>
+</ul>
+</section>
+<section id="names">
+<h3>Names<a class="headerlink" href="#names" title="Link to this heading">#</a></h3>
+<ul class="simple">
 <li><p>Variable names are <code class="docutils literal notranslate"><span class="pre">mixedCase</span></code> (deviation from PEP 8).</p></li>
 <li><p>Function parameter names are <code class="docutils literal notranslate"><span class="pre">mixedCase</span></code> (deviation from PEP 8).</p></li>
 <li><p>Class names, function names, method names, and global constant names
 correspond to the PEP 8 scheme.</p></li>
 </ul>
-<section id="method-naming-conventions">
-<h3>Method naming conventions<a class="headerlink" href="#method-naming-conventions" title="Link to this heading">#</a></h3>
+<section id="method-names">
+<h4>Method names<a class="headerlink" href="#method-names" title="Link to this heading">#</a></h4>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">new_...</span></code>: Create an instance and return the object reference.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">add_new_...</span></code>: Create an instance and add it to the novel. Return
 the element ID.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">create_...</span></code>: Create anything.</p></li>
 </ul>
+</section>
 </section>
 </section>
 <section id="how-to-use-the-library-with-plugins-and-other-applications">
@@ -543,9 +580,10 @@ passes the project-specific paths as parameters.</p>
 <p class="admonition-title">Important</p>
 <p>The <em>inliner.py</em> packager tool discards docstrings of
 imported modules in order to save memory. Docstrings are considered
-to be all strings that begin and end with three double quotes. Thus,
-multiline strings not to be discarded during building <em>must</em> start
-and end with three single quotes.</p>
+to be all strings that begin and end with three double quotes.
+Thus, multiline strings not to be discarded during building
+<em>must</em> start and end with three single quotes.
+Better use adjacent strings within brackets (see above).</p>
 </div>
 </section>
 </section>
@@ -598,7 +636,15 @@ and end with three single quotes.</p>
   <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
     <ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#coding-conventions">Coding conventions</a><ul class="nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#method-naming-conventions">Method naming conventions</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#runtime-environment">Runtime environment</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#formatting">Formatting</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#comments">Comments</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#strings">Strings</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#packages-and-modules">Packages and modules</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#names">Names</a><ul class="nav section-nav flex-column">
+<li class="toc-h4 nav-item toc-entry"><a class="reference internal nav-link" href="#method-names">Method names</a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#how-to-use-the-library-with-plugins-and-other-applications">How to use the library with plugins and other applications</a></li>
