@@ -518,7 +518,9 @@ translation with GNU gettext, like: <code class="code docutils literal notransla
 <li><p>For multiline strings, it is preferable to use adjacent strings within brackets, like so:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="p">(</span>
     <span class="s1">'this is my really, really, really, really, really, really, '</span>
-    <span class="s1">'really long string that I would like to shorten.'</span>
+    <span class="s1">'really long string that I would like to shorten.</span><span class="se">\n</span><span class="s1">'</span>
+    <span class="s1">'This ist a new line.</span><span class="se">\n</span><span class="s1">'</span>
+    <span class="s1">'Another new line</span><span class="se">\n</span><span class="s1">'</span>
 <span class="p">)</span>
 </pre></div>
 </div>
